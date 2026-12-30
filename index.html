@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pathan Digital Poultry Farm | مکمل پولٹری کاروبار</title>
+<style>
+:root{--green:#176b45;--dark:#123b2b;--lime:#d8edc4;--cream:#f7f8f2;--gold:#e7b84b;--ink:#203229}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+header{background:linear-gradient(120deg,#103c2b,#1c8050);color:#fff;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-size:22px;font-weight:800}.brand small{display:block;font-size:12px;font-weight:400;color:#d8edc4}
+nav{display:flex;gap:8px;flex-wrap:wrap}button,.btn{border:0;border-radius:10px;padding:10px 15px;cursor:pointer;font-weight:700;font-size:14px}
+nav button{background:transparent;color:#fff}nav button:hover{background:#ffffff20}
+.primary{background:var(--gold);color:#243322}.secondary{background:#e8f2e9;color:var(--dark)}.outline{background:transparent;border:1px solid #d7e6d9;color:var(--green)}
+.hero{padding:58px 6%;background:linear-gradient(90deg,#0c3529dd,#0c352988),url('https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=1800&q=85') center/cover;color:white}
+.hero h1{font-size:clamp(30px,5vw,52px);max-width:720px;line-height:1.25;margin:0 0 14px}.hero p{max-width:650px;font-size:17px}
+.wrap{max-width:1150px;margin:auto;padding:28px 5%}.section-title{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}.muted{color:#68786d}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:18px}
+.card{background:#fff;border:1px solid #e4ebe2;border-radius:16px;overflow:hidden;box-shadow:0 5px 18px #183c2510}.card img{width:100%;height:150px;object-fit:cover;background:#e9eee8}.card-body{padding:16px}.tag{display:inline-block;background:#e7f3e8;color:var(--green);padding:3px 9px;border-radius:30px;font-size:12px}
+.price{font-weight:800;color:var(--green);font-size:18px}.card-actions{display:flex;gap:8px;margin-top:12px}.card-actions button{flex:1}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:22px}.stat{background:#fff;border:1px solid #e4ebe2;padding:17px;border-radius:14px}.stat b{display:block;font-size:24px;color:var(--green)}
+.panel{background:white;border:1px solid #e2eae1;border-radius:16px;padding:20px;margin-top:18px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #ccd9ce;border-radius:9px;font:inherit;margin:5px 0 12px;background:#fff}
+label{font-weight:700;font-size:14px}.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+table{width:100%;border-collapse:collapse;background:white}th,td{text-align:right;padding:11px;border-bottom:1px solid #e8eee7}th{background:#eff6ed}
+.notice{background:#fff6dc;border:1px solid #f0dda3;padding:12px;border-radius:10px;color:#604c17}
+.hidden{display:none!important}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.tabs button.active{background:var(--green);color:white}
+footer{background:#102f24;color:#dce9df;padding:28px 5%;margin-top:35px}footer p{margin:5px 0}
+@media(max-width:600px){header{align-items:flex-start}.hero{padding:42px 5%}.card-actions{flex-direction:column}table{font-size:13px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand">🐔 PATHAN DIGITAL POULTRY FARM<small>مکمل پولٹری کاروبار کا آن لائن پلیٹ فارم</small></div>
+ <nav>
+  <button onclick="show('home')">Home</button><button onclick="show('products')">Products</button>
+  <button onclick="show('orders')">My Orders</button><button onclick="show('account')">My Account</button>
+  <button onclick="show('admin')">Admin Panel</button>
+ </nav>
+</header>
+<main id="home">
+ <section class="hero">
+  <span class="tag">معیاری پولٹری مصنوعات</span>
+  <h1>آپ کے پولٹری کاروبار کا قابلِ اعتماد ساتھی</h1>
+  <p>چوزے، تیار مرغیاں، انڈے، فیڈ اور پولٹری سے متعلق ضروری مصنوعات ایک ہی جگہ دریافت کریں۔ آرڈر کی تفصیل جمع کروائیں اور ہماری ٹیم سے رابطہ کریں۔</p>
+  <button class="primary" onclick="show('products')">Products دیکھیں</button>
+  <button class="secondary" onclick="show('account')">My Account بنائیں</button>
+ </section>
+ <section class="wrap">
+  <div class="section-title"><div><h2>ہمارا کاروبار</h2><div class="muted">فارم سے متعلق بنیادی سہولیات</div></div></div>
+  <div class="grid">
+   <article class="card"><div class="card-body"><span class="tag">01</span><h3>چوزے اور مرغیاں</h3><p>دستیابی اور مقدار کے مطابق آرڈر کی درخواست۔</p></div></article>
+   <article class="card"><div class="card-body"><span class="tag">02</span><h3>انڈے اور فیڈ</h3><p>پولٹری کاروبار کے لیے ضروری مصنوعات۔</p></div></article>
+   <article class="card"><div class="card-body"><span class="tag">03</span><h3>آرڈر مینجمنٹ</h3><p>اپنی آرڈر درخواست اور اس کی پیش رفت دیکھیں۔</p></div></article>
+  </div>
+ </section>
+</main>
+<section id="products" class="wrap hidden">
+ <div class="section-title"><div><h2>Our Products</h2><p class="muted">نمونہ قیمتیں صرف ڈیمو کے لیے ہیں؛ اصل قیمت اور دستیابی فارم سے کنفرم کریں۔</p></div></div>
+ <div class="grid" id="productGrid"></div>
+</section>
+<section id="orders" class="wrap hidden">
+ <h2>Place an Order</h2><div class="notice">یہ ابتدائی ڈیمو ہے۔ یہاں جمع ہونے والی درخواست صرف اسی براؤزر میں محفوظ ہوتی ہے؛ حقیقی آرڈر یا ادائیگی نہیں ہوتی۔</div>
+ <div class="panel"><form id="orderForm"><div class="form-grid">
+ <div><label>آپ کا نام</label><input id="custName" required></div><div><label>موبائل نمبر</label><input id="custPhone" required></div>
+ <div><label>مصنوعات</label><select id="prodSelect"></select></div><div><label>مقدار</label><input id="qty" type="number" min="1" value="1" required></div>
+ </div><label>ڈیلیوری کا پتہ</label><textarea id="address" rows="2" required></textarea>
+ <button class="primary">آرڈر درخواست جمع کریں</button></form></div>
+ <div class="panel"><h3>آپ کی درخواستیں</h3><div id="orderList" class="muted">ابھی کوئی آرڈر موجود نہیں۔</div></div>
+</section>
+<section id="account" class="wrap hidden">
+ <h2>Customer Account</h2><div class="notice">یہ صرف فرنٹ اینڈ نمونہ ہے، حقیقی لاگ اِن یا محفوظ اکاؤنٹ نہیں۔ اصل اکاؤنٹ سسٹم کے لیے سرور، ڈیٹابیس اور محفوظ تصدیق درکار ہوگی۔</div>
+ <div class="panel"><div class="tabs"><button class="active" onclick="accountTab('register',this)">رجسٹریشن</button><button onclick="accountTab('login',this)">لاگ اِن</button></div>
+ <div id="register"><div class="form-grid"><div><label>پورا نام</label><input placeholder="نام"></div><div><label>موبائل نمبر</label><input placeholder="03xx xxxxxxx"></div><div><label>ای میل</label><input type="email" placeholder="name@example.com"></div><div><label>شہر</label><input placeholder="شہر"></div></div><button class="primary" onclick="alert('یہ ڈیمو فارم ہے۔ حقیقی رجسٹریشن کے لیے بیک اینڈ درکار ہے۔')">رجسٹر (ڈیمو)</button></div>
+ <div id="login" class="hidden"><label>ای میل یا موبائل</label><input><label>پاس ورڈ</label><input type="password"><button class="primary" onclick="alert('یہ ڈیمو لاگ اِن ہے؛ حقیقی تصدیق فعال نہیں۔')">لاگ اِن (ڈیمو)</button></div></div>
+ <div class="panel"><h3>ادائیگی کی معلومات</h3><p>آرڈر کی ادائیگی کی شرائط، بینک تفصیلات یا ڈیلیوری پر ادائیگی کی سہولت کاروبار کی تصدیق کے بعد یہاں شامل کی جا سکتی ہے۔</p><p class="muted">اس نمونے میں والٹ، حقیقی ڈپازٹ یا رقم نکلوانے کی سہولت فعال نہیں ہے۔</p></div>
+</section>
+<section id="admin" class="wrap hidden">
+ <h2>Admin Dashboard — Demo</h2><div class="notice">یہ عوامی نمونہ ہے، محفوظ ایڈمن لاگ اِن نہیں۔ اسے حقیقی کاروبار میں استعمال کرنے سے پہلے سرور سائیڈ ایڈمن تصدیق ضروری ہے۔</div>
+ <div class="stats"><div class="stat"><span>مصنوعات</span><b>5</b></div><div class="stat"><span>آرڈر درخواستیں</span><b id="adminCount">0</b></div><div class="stat"><span>صارفین</span><b>—</b></div></div>
+ <div class="panel"><h3>موصولہ آرڈر درخواستیں</h3><div id="adminOrders" class="muted">ابھی کوئی درخواست نہیں۔</div></div>
+ <div class="panel"><h3>ایڈمن کے لیے اگلے مراحل</h3><p>مصنوعات شامل/ترمیم کرنا، اسٹاک اپ ڈیٹ، آرڈر کی منظوری، ڈیلیوری اسٹیٹس، اور ادائیگی کی تصدیق۔</p></div>
+</section>
+<footer><b>PATHAN DIGITAL POULTRY FARM | پٹھان ڈیجیٹل پولٹری فارم</b><p>بہاولنگر، پنجاب — معیاری پولٹری مصنوعات اور کاروباری سہولیات</p><p>رابطہ: [اپنا فون نمبر] · بہاولنگر، پنجاب، پاکستان</p><small>© 2026 Pathan Digital Poultry Farm — ابتدائی ویب ڈیزائن ڈیمو</small></footer>
+<script>
+const products=[
+ {name:'ایک روزہ چوزے',kind:'چوزے',price:'قیمت معلوم کریں',img:'https://images.unsplash.com/photo-1555852095-64e7428df0fa?auto=format&fit=crop&w=700&q=80'},
+ {name:'برائلر مرغیاں',kind:'مرغیاں',price:'قیمت معلوم کریں',img:'https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=700&q=80'},
+ {name:'فارم کے انڈے',kind:'انڈے',price:'قیمت معلوم کریں',img:'https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=700&q=80'},
+ {name:'پولٹری فیڈ',kind:'فیڈ',price:'قیمت معلوم کریں',img:'https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=700&q=80'},
+ {name:'فارم سپلائیز',kind:'سامان',price:'رابطہ کریں',img:'https://images.unsplash.com/photo-1589927986089-35812388d1f4?auto=format&fit=crop&w=700&q=80'}
+];
+const grid=document.getElementById('productGrid'),sel=document.getElementById('prodSelect');
+products.forEach((p,i)=>{grid.innerHTML+=`<article class="card"><img src="${p.img}" alt="${p.name}"><div class="card-body"><span class="tag">${p.kind}</span><h3>${p.name}</h3><div class="price">${p.price}</div><div class="card-actions"><button class="primary" onclick="chooseProduct(${i})">آرڈر درخواست</button></div></div></article>`;sel.innerHTML+=`<option>${p.name}</option>`});
+function show(id){['home','products','orders','account','admin'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));window.scrollTo(0,0);if(id==='orders'||id==='admin')renderOrders()}
+function chooseProduct(i){sel.selectedIndex=i;show('orders')}
+function accountTab(id,btn){document.getElementById('register').classList.toggle('hidden',id!=='register');document.getElementById('login').classList.toggle('hidden',id!=='login');document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));btn.classList.add('active')}
+function getOrders(){try{return JSON.parse(localStorage.getItem('asiaDemoOrders')||'[]')}catch(e){return []}}
+function renderOrders(){let a=getOrders();document.getElementById('adminCount').textContent=a.length;let markup=a.length?a.map((o,i)=>`<p><b>#${i+1} ${o.product}</b> — ${o.name}، مقدار: ${o.qty}، رابطہ: ${o.phone}<br><small>${o.address}</small></p>`).join('<hr>'):'ابھی کوئی آرڈر موجود نہیں۔';document.getElementById('orderList').innerHTML=markup;document.getElementById('adminOrders').innerHTML=markup}
+document.getElementById('orderForm').addEventListener('submit',e=>{e.preventDefault();let a=getOrders();a.push({name:custName.value,phone:custPhone.value,product:prodSelect.value,qty:qty.value,address:address.value});localStorage.setItem('asiaDemoOrders',JSON.stringify(a));e.target.reset();renderOrders();alert('ڈیمو درخواست اس براؤزر میں محفوظ ہو گئی ہے۔');});
+</script>
+</body></html>
